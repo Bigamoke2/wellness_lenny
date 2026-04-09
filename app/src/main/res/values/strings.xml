@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">WellnessApp_Lennon</string>
+    <string name="meditation">
+        The benefits of meditation:\n
+        1.It is healthy for the body\n
+        2.It cools the mind of a person\n
+        3.Lower the heart rate of a person\n
+        4.Reduces headache\n
+        5.Better sleep quality\n
+
+    </string>
+    <string name="hydrationalert">
+        Benefits of hydrating properly"\n
+        1.Brain Performance and Mood: Even mild dehydration (1–3% fluid loss) can impair memory, focus, and reaction times.\n
+        2.Energy Levels: Dehydration slows down circulation, making the heart work harder to pump oxygen.\n
+        3.Weight Management: Drinking water before meals can increase satiety\n
+        4.Kidney and Heart Health: Water helps the kidneys filter waste and toxins from the blood.\n
+        5.Disease Prevention: Regular hydration is linked to a reduced risk of kidney stones, urinary tract infections (UTIs), and certain types of headaches.\n
+
+
+    </string>
+
+<!--    start exercise-->
+<!--    <string name="startexercise">-->
+<!--        d cognitive functioning as you age. \n-->
+<!--    </string>-->
+
+<!--    <string name="Dailymotivation">-->
+
+<!--    </string>-->
+</resources>
