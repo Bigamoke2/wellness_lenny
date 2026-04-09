@@ -87,6 +87,7 @@ fun loadInterstitialAd(){
                 mInterstitialAd = ad;
             }
 
+
             override fun onAdFailedToLoad(p0: LoadAdError) {
                 super.onAdFailedToLoad(p0)
                 mInterstitialAd = null
